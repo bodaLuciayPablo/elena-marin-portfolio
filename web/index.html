@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elena Marín — Diseñadora gráfica_Madrid</title>
+  <meta name="description" content="Identidad visual, diseño editorial y dirección de arte desde Madrid.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Poppins:wght@300&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="cabecera">
+    <a class="cabecera_celda cabecera_logo" href="index.html" aria-label="Elena Marín, inicio">
+      <span class="cabecera_logotipo" aria-hidden="true">elena_marín</span>
+    </a>
+    <div class="cabecera_celda cabecera_descriptor" aria-hidden="true"></div>
+    <nav class="cabecera_nav" aria-label="Principal">
+      <a class="cabecera_celda mono" href="proyectos.html">Proyectos</a><a class="cabecera_celda mono" href="sobre-mi.html">Sobre mí</a><a class="cabecera_celda mono" href="lab.html">Lab / Archivo</a><a class="cabecera_celda mono" href="contacto.html">Contacto</a>
+    </nav>
+    <div class="cabecera_celda cabecera_idioma idioma mono"><a data-idioma="es" href="index.html" lang="es" aria-current="true">ES</a><span aria-hidden="true">/</span><a data-idioma="en" href="index-en.html" lang="en">EN</a></div>
+    <div class="cabecera_celda cabecera_espacio" aria-hidden="true"></div>
+    <button class="cabecera_celda cabecera_menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+      <img src="assets/img/icono-menu.svg" alt="" width="19.5" height="9.5">
+    </button>
+  </header>
+
+  <!-- ============ MENÚ MÓVIL ============ -->
+  <div class="menu-movil" id="menu-movil" hidden>
+    <div class="menu-movil_barra">
+      <span class="visualmente-oculto">Menú</span>
+      <button class="menu-movil_cerrar" type="button" aria-label="Cerrar menú">
+        <img src="assets/img/icono-cerrar.svg" alt="" width="16.12" height="16.12">
+      </button>
+    </div>
+    <nav aria-label="Menú móvil">
+      <a class="menu-movil_enlace" href="proyectos.html">Proyectos <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a><a class="menu-movil_enlace" href="sobre-mi.html">Sobre mí <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a><a class="menu-movil_enlace" href="lab.html">Lab / Archivo <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a><a class="menu-movil_enlace" href="contacto.html">Contacto <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a>
+    </nav>
+    <div class="menu-movil_pie">
+      <a class="mono" href="mailto:elenam969@gmail.com">elenam969@gmail.com</a>
+      <div class="idioma mono"><a data-idioma="es" href="index.html" lang="es" aria-current="true">ES</a><span aria-hidden="true">/</span><a data-idioma="en" href="index-en.html" lang="en">EN</a></div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ============ INTRO ============ -->
+    <section class="intro contenedor">
+      <p class="mono gris descriptor">Diseñadora gráfica_Madrid</p>
+      <h1 class="h1">Identidad visual, diseño editorial y dirección de arte.</h1>
+      <div class="intro_fila rejilla">
+        <div class="intro_texto">
+          <p class="entradilla">Hola, soy Elena. Hago diseño gráfico para proyectos culturales<br class="solo-escritorio"> y con impacto social.</p>
+          <a class="boton-cta boton-cta--negro" href="proyectos.html">
+            <span class="boton-cta_texto">Ver proyectos</span>
+            <span class="boton-cta_flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESTACADOS ============ -->
+    <section class="seccion destacados" aria-labelledby="t-destacados">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <h2 class="mono" id="t-destacados">Destacados</h2>
+          <div class="encabezado-seccion_derecha">
+            <span class="mono gris" data-contador>01 / 04</span>
+            <div class="flechas">
+              <button class="boton-flecha" type="button" data-anterior aria-label="Anterior"><img class="icono icono-flecha-izq" src="assets/img/flecha-izq.svg" alt=""></button>
+              <button class="boton-flecha" type="button" data-siguiente aria-label="Siguiente"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carrusel carrusel--destacados" data-carrusel>
+        <a class="tarjeta" href="proyecto-changemakers.html">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto tarjeta_foto--izq" src="assets/img/changemakers.jpg" alt="Banner del Changemakers Day 2026 con la ilustración de Madrid" loading="lazy">
+            <span class="etiqueta">Identidad</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h3 class="tarjeta_titulo">Changemakers Day 2026</h3>
+              <p class="mono gris">Ashoka España_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="proyecto-museo.html">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto tarjeta_foto--zoom" src="assets/img/museo.jpg" alt="Lona de la exposición «Curiosidad por naturaleza» en la fachada del museo" loading="lazy">
+            <span class="etiqueta">Identidad</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h3 class="tarjeta_titulo">Museo de Ciencias Naturales</h3>
+              <p class="mono gris">Exposición temporal_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="proyecto-tregua.html">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/tregua.jpg" alt="Publicación Tregua abierta sobre una mesa" loading="lazy">
+            <span class="etiqueta">Editorial</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h3 class="tarjeta_titulo">Tregua</h3>
+              <p class="mono gris">Cliente_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="proyecto-ainhoa.html">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/ainhoa-principal.jpg" alt="Captura de la web de Ainhoa Agüera" loading="lazy">
+            <span class="etiqueta">Web</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h3 class="tarjeta_titulo">Ainhoa Agüera</h3>
+              <p class="mono gris">Estilista de moda_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ÍNDICE DE PROYECTOS ============ -->
+    <section class="seccion indice contenedor" aria-labelledby="t-indice">
+      <div class="rejilla">
+        <div class="indice_etiqueta encabezado-seccion">
+          <h2 class="mono" id="t-indice">Índice</h2>
+          <span class="mono gris">06 proyectos</span>
+        </div>
+        <div class="indice_lista">
+          <a class="fila-indice" href="proyecto-changemakers.html">
+            <span class="fila-indice_titulo">Changemakers Day 2026</span>
+            <span class="fila-indice_meta mono gris">Ashoka España_2026</span>
+            <span class="accion"><span>Identidad</span><img class="icono icono-flecha-pequena" src="assets/img/flecha-pequena.svg" alt=""></span>
+          </a>
+          <a class="fila-indice" href="proyecto-museo.html">
+            <span class="fila-indice_titulo">Museo de Ciencias Naturales</span>
+            <span class="fila-indice_meta mono gris">Exposición temporal_2026</span>
+            <span class="accion"><span>Identidad</span><img class="icono icono-flecha-pequena" src="assets/img/flecha-pequena.svg" alt=""></span>
+          </a>
+          <a class="fila-indice" href="#">
+            <span class="fila-indice_titulo">Desarrollo de cubiertas</span>
+            <span class="fila-indice_meta mono gris">Anaya_Larousse_2026</span>
+            <span class="accion"><span>Editorial</span><img class="icono icono-flecha-pequena" src="assets/img/flecha-pequena.svg" alt=""></span>
+          </a>
+          <a class="fila-indice" href="proyecto-tregua.html">
+            <span class="fila-indice_titulo">Tregua</span>
+            <span class="fila-indice_meta mono gris">Cliente_2026</span>
+            <span class="accion"><span>Editorial</span><img class="icono icono-flecha-pequena" src="assets/img/flecha-pequena.svg" alt=""></span>
+          </a>
+          <a class="fila-indice" href="#">
+            <span class="fila-indice_titulo">Artículo Marcos Ana</span>
+            <span class="fila-indice_meta mono gris">Cliente_2025</span>
+            <span class="accion"><span>Editorial</span><img class="icono icono-flecha-pequena" src="assets/img/flecha-pequena.svg" alt=""></span>
+          </a>
+          <a class="fila-indice" href="proyecto-ainhoa.html">
+            <span class="fila-indice_titulo">Ainhoa Agüera</span>
+            <span class="fila-indice_meta mono gris">Estilista de moda_2026</span>
+            <span class="accion"><span>Web</span><img class="icono icono-flecha-pequena" src="assets/img/flecha-pequena.svg" alt=""></span>
+          </a>
+          <div class="indice_accion">
+            <a class="boton-cta boton-cta--lima" href="proyectos.html">
+              <span class="boton-cta_texto">Ver todo</span>
+              <span class="boton-cta_flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAB / ARCHIVO ============ -->
+    <section class="seccion lab" aria-labelledby="t-lab">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <h2 class="mono" id="t-lab">Lab / Archivo</h2>
+          <span class="mono gris">03 series</span>
+        </div>
+      </div>
+      <div class="lab_fila">
+        <div class="lab_intro">
+          <p class="entradilla">Proyectos personales: libros de artista, dibujo y grabado.<span class="solo-escritorio"> Lo que hago cuando nadie me lo encarga.</span></p>
+          <a class="boton-cta boton-cta--negro solo-escritorio" href="lab.html">
+            <span class="boton-cta_texto">Ver archivo</span>
+            <span class="boton-cta_flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </a>
+        </div>
+        <div class="carrusel carrusel--lab">
+          <a class="tarjeta" href="lab.html#libros-de-artista">
+            <div class="tarjeta_imagen">
+              <img class="tarjeta_foto" src="assets/img/lab-libros.jpg" alt="Dos libros de artista con cubierta rosa" loading="lazy">
+              <span class="etiqueta">Lab</span>
+            </div>
+            <div class="tarjeta_contenido">
+              <div class="tarjeta_textos">
+                <h3 class="tarjeta_titulo">Libros de artista</h3>
+                <p class="mono gris">Ver sección</p>
+              </div>
+              <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+            </div>
+          </a>
+          <a class="tarjeta" href="lab.html#dibujo">
+            <div class="tarjeta_imagen">
+              <img class="tarjeta_foto" src="assets/img/lab-dibujo.jpg" alt="Dibujo de trazos de colores sobre fondo blanco" loading="lazy">
+              <span class="etiqueta">Lab</span>
+            </div>
+            <div class="tarjeta_contenido">
+              <div class="tarjeta_textos">
+                <h3 class="tarjeta_titulo">Dibujo</h3>
+                <p class="mono gris">Ver sección</p>
+              </div>
+              <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="seccion contenedor" aria-labelledby="t-contacto">
+      <div class="panel-contacto">
+        <div class="panel-contacto_pestana"><span class="mono">Contacto</span></div>
+        <div class="panel-contacto_contenido">
+          <h2 class="h2" id="t-contacto">¿Tienes un proyecto?<br>Escríbeme.</h2>
+          <div class="panel-contacto_correo">
+            <span class="mono">elenam969@gmail.com</span>
+            <a class="boton boton--negro" href="mailto:elenam969@gmail.com">Escribir</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie_columnas">
+        <p class="entradilla pie_lema">Identidad visual, diseño editorial y dirección de arte desde Madrid.</p>
+        <div class="pie_col mono">
+          <p class="gris">Secciones</p>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="sobre-mi.html">Sobre mí</a>
+          <a href="lab.html">Lab / Archivo</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="pie_col mono">
+          <p class="gris">Contacto</p>
+          <a href="mailto:elenam969@gmail.com">Email</a>
+          <a href="https://www.instagram.com/elenamarinmari/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/elena-mar%C3%ADn-trivi%C3%B1o-993654151/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="pie_col pie_col--estudio mono">
+          <p class="gris">Estudio</p>
+          <p>Madrid, España</p>
+          <p>Disponible para encargos</p>
+          <a class="sin-subrayado" href="mailto:elenam969@gmail.com">elenam969@gmail.com</a>
+        </div>
+      </div>
+      <div class="pie_legal mono gris">
+        <a class="sin-subrayado" href="aviso-legal.html">Aviso legal_Privacidad</a>
+        <span>© 2026</span>
+      </div>
+      <p class="logo-pie">elena_marín</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos — Elena Marín</title>
+  <meta name="description" content="Identidad visual, diseño editorial y dirección de arte desde Madrid.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Poppins:wght@300&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="cabecera">
+    <a class="cabecera_celda cabecera_logo" href="index.html" aria-label="Elena Marín, inicio">
+      <span class="cabecera_logotipo" aria-hidden="true">elena_marín</span>
+    </a>
+    <div class="cabecera_celda cabecera_descriptor" aria-hidden="true"></div>
+    <nav class="cabecera_nav" aria-label="Principal">
+      <a class="cabecera_celda mono" href="proyectos.html" aria-current="page">Proyectos</a><a class="cabecera_celda mono" href="sobre-mi.html">Sobre mí</a><a class="cabecera_celda mono" href="lab.html">Lab / Archivo</a><a class="cabecera_celda mono" href="contacto.html">Contacto</a>
+    </nav>
+    <div class="cabecera_celda cabecera_idioma idioma mono"><a data-idioma="es" href="proyectos.html" lang="es" aria-current="true">ES</a><span aria-hidden="true">/</span><a data-idioma="en" href="proyectos-en.html" lang="en">EN</a></div>
+    <div class="cabecera_celda cabecera_espacio" aria-hidden="true"></div>
+    <button class="cabecera_celda cabecera_menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+      <img src="assets/img/icono-menu.svg" alt="" width="19.5" height="9.5">
+    </button>
+  </header>
+
+  <!-- ============ MENÚ MÓVIL ============ -->
+  <div class="menu-movil" id="menu-movil" hidden>
+    <div class="menu-movil_barra">
+      <span class="visualmente-oculto">Menú</span>
+      <button class="menu-movil_cerrar" type="button" aria-label="Cerrar menú">
+        <img src="assets/img/icono-cerrar.svg" alt="" width="16.12" height="16.12">
+      </button>
+    </div>
+    <nav aria-label="Menú móvil">
+      <a class="menu-movil_enlace" href="proyectos.html" aria-current="page">Proyectos <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a><a class="menu-movil_enlace" href="sobre-mi.html">Sobre mí <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a><a class="menu-movil_enlace" href="lab.html">Lab / Archivo <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a><a class="menu-movil_enlace" href="contacto.html">Contacto <img class="icono icono-siguiente" src="assets/img/icono-siguiente-blanco.svg" alt=""></a>
+    </nav>
+    <div class="menu-movil_pie">
+      <a class="mono" href="mailto:elenam969@gmail.com">elenam969@gmail.com</a>
+      <div class="idioma mono"><a data-idioma="es" href="proyectos.html" lang="es" aria-current="true">ES</a><span aria-hidden="true">/</span><a data-idioma="en" href="proyectos-en.html" lang="en">EN</a></div>
+    </div>
+  </div>
+
+  <main>
+    <section class="titulo-pagina contenedor">
+      <div class="titulo-pagina_fila">
+        <h1 class="display">Proyectos</h1>
+        <span class="mono gris titulo-pagina_contador" data-contador-proyectos>05 proyectos</span>
+      </div>
+      <p class="entradilla titulo-pagina_intro">Identidades, cubiertas, webs y gráfica para eventos, ordenadas por disciplina y año.</p>
+      <div class="filtros" role="toolbar" aria-label="Filtrar por disciplina" data-filtros>
+        <button class="filtros_flecha" type="button" data-filtro-anterior aria-label="Filtro anterior"><img class="icono icono-flecha-izq" src="assets/img/flecha-izq.svg" alt=""></button>
+        <button class="filtros_pestana mono" type="button" data-filtro="todo" aria-pressed="true">Todo</button>
+        <button class="filtros_pestana mono" type="button" data-filtro="identidad" aria-pressed="false">Identidad</button>
+        <button class="filtros_pestana mono" type="button" data-filtro="editorial" aria-pressed="false">Editorial</button>
+        <button class="filtros_pestana mono" type="button" data-filtro="web" aria-pressed="false">Web</button>
+        <button class="filtros_flecha" type="button" data-filtro-siguiente aria-label="Filtro siguiente"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></button>
+      </div>
+    </section>
+
+    <section class="seccion contenedor" aria-label="Listado de proyectos">
+      <div class="rejilla-proyectos" data-rejilla>
+        <a class="tarjeta" href="proyecto-changemakers.html" data-categoria="identidad">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/changemakers.jpg" alt="Banner del Changemakers Day 2026 con la ilustración de Madrid" loading="lazy">
+            <span class="etiqueta">Identidad</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h2 class="tarjeta_titulo">Changemakers Day 2026</h2>
+              <p class="mono gris">Ashoka España_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="proyecto-museo.html" data-categoria="identidad">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/museo.jpg" alt="Lona de la exposición «Curiosidad por naturaleza» en la fachada del museo" loading="lazy">
+            <span class="etiqueta">Identidad</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h2 class="tarjeta_titulo">Museo de Ciencias Naturales</h2>
+              <p class="mono gris">Exposición temporal_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="proyecto-tregua.html" data-categoria="editorial">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/tregua.jpg" alt="Dos ejemplares de la revista Tregua" loading="lazy">
+            <span class="etiqueta">Editorial</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h2 class="tarjeta_titulo">Tregua</h2>
+              <p class="mono gris">Cliente_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="#" data-categoria="editorial">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/marcos-ana.jpg" alt="Revista abierta por el artículo sobre Marcos Ana" loading="lazy">
+            <span class="etiqueta">Editorial</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h2 class="tarjeta_titulo">Artículo Marcos Ana</h2>
+              <p class="mono gris">Cliente_2025</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+        <a class="tarjeta" href="proyecto-ainhoa.html" data-categoria="web">
+          <div class="tarjeta_imagen">
+            <img class="tarjeta_foto" src="assets/img/ainhoa-principal.jpg" alt="Captura de la web de Ainhoa Agüera" loading="lazy">
+            <span class="etiqueta">Web</span>
+          </div>
+          <div class="tarjeta_contenido">
+            <div class="tarjeta_textos">
+              <h2 class="tarjeta_titulo">Ainhoa Agüera</h2>
+              <p class="mono gris">Estilista de moda_2026</p>
+            </div>
+            <span class="boton-flecha"><img class="icono icono-flecha" src="assets/img/flecha-der.svg" alt=""></span>
+          </div>
+        </a>
+      </div>
+      <p class="mono gris rejilla-vacia" data-vacio hidden>No hay proyectos en esta categoría todavía.</p>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie_columnas">
+        <p class="entradilla pie_lema">Identidad visual, diseño editorial y dirección de arte desde Madrid.</p>
+        <div class="pie_col mono">
+          <p class="gris">Secciones</p>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="sobre-mi.html">Sobre mí</a>
+          <a href="lab.html">Lab / Archivo</a>
+          <a href="contacto.html">Contacto</a>
+        </div>
+        <div class="pie_col mono">
+          <p class="gris">Contacto</p>
+          <a href="mailto:elenam969@gmail.com">Email</a>
+          <a href="https://www.instagram.com/elenamarinmari/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/elena-mar%C3%ADn-trivi%C3%B1o-993654151/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="pie_col pie_col--estudio mono">
+          <p class="gris">Estudio</p>
+          <p>Madrid, España</p>
+          <p>Disponible para encargos</p>
+          <a class="sin-subrayado" href="mailto:elenam969@gmail.com">elenam969@gmail.com</a>
+        </div>
+      </div>
+      <div class="pie_legal mono gris">
+        <a class="sin-subrayado" href="aviso-legal.html">Aviso legal_Privacidad</a>
+        <span>© 2026</span>
+      </div>
+      <p class="logo-pie">elena_marín</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
