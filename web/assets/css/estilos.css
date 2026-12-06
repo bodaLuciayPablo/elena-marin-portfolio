@@ -999,3 +999,6 @@ a.boton-flecha:hover { background: var(--color-fondo-accion); }
 @media (min-width: 1024px) { .legal { margin-left: calc((100% + var(--espacio-md, 24px)) * 5 / 12); } }
 .legal p:not(.mono) { font-size: 15px; }
 @media (min-width: 1024px) { .legal p:not(.mono) { font-size: 17px; } }
+
+/* Sobre mí móvil: el filete de la etiqueta ya separa; sin doble línea encima de la trayectoria */
+@media (max-width: 1023px) { .ficha_etiqueta-col + .trayectoria { border-top: 0; } }
