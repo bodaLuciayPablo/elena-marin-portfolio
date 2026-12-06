@@ -57,7 +57,7 @@ EN = {
     "Web": "Web",
     "Lab": "Lab",
     "Todo": "All",
-    "Identidades, cubiertas, webs y gráfica para eventos, ordenadas por disciplina y año.": "Identities, book covers, websites and event graphics, sorted by discipline and year.",
+    "Identidades, diseño editorial, webs y gráfica para eventos, ordenadas por disciplina y año.": "Identities, editorial design, websites and event graphics, sorted by discipline and year.",
     "Filtrar por disciplina": "Filter by discipline",
     "Filtro anterior": "Previous filter",
     "Filtro siguiente": "Next filter",

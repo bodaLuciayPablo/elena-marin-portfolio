@@ -86,7 +86,7 @@ proyectos_main = f'''  <main>
         <h1 class="display">Proyectos</h1>
         <span class="mono gris titulo-pagina_contador" data-contador-proyectos>05 proyectos</span>
       </div>
-      <p class="entradilla titulo-pagina_intro">Identidades, cubiertas, webs y gráfica para eventos, ordenadas por disciplina y año.</p>
+      <p class="entradilla titulo-pagina_intro">Identidades, diseño editorial, webs y gráfica para eventos, ordenadas por disciplina y año.</p>
       <div class="filtros" role="toolbar" aria-label="Filtrar por disciplina" data-filtros>
         <button class="filtros_flecha" type="button" data-filtro-anterior aria-label="Filtro anterior">{FLECHA_IZQ}</button>
         <button class="filtros_pestana mono" type="button" data-filtro="todo" aria-pressed="true">Todo</button>
