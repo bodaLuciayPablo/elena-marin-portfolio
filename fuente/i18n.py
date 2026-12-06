@@ -65,6 +65,17 @@ EN = {
     "No hay proyectos en esta categoría todavía.": "No projects in this category yet.",
     "Desarrollo de cubiertas": "Book cover development",
     "Artículo Marcos Ana": "Marcos Ana article",
+    "LABASAD_2026": "LABASAD_2026",
+    "Diseño editorial_Maquetación": "Editorial design_Layout",
+    "Revista, 8 páginas": "Magazine, 8 pages",
+    "Maquetación de «23 años en las cárceles de Franco», un reportaje de Javier Rodríguez Godoy sobre el poeta Fernando Macarro, conocido como Marcos Ana.": "Layout of “23 años en las cárceles de Franco” (23 years in Franco’s prisons), a feature by Javier Rodríguez Godoy on the poet Fernando Macarro, known as Marcos Ana.",
+    "Un azul profundo unifica todo el artículo: las fotografías de archivo van en monotono, el nombre manuscrito de Marcos Ana hace de cabecera en la portada y las citas destacadas en itálica marcan el ritmo de la lectura.": "A deep blue ties the whole article together: archive photographs are printed as monotones, Marcos Ana’s handwritten name works as the masthead on the cover, and italic pull quotes set the reading pace.",
+    "Portada de la revista con el retrato de Marcos Ana": "Magazine cover with a portrait of Marcos Ana",
+    "Doble página interior con fotografías de archivo": "Inside spread with archive photographs",
+    "Portada del artículo": "Article cover",
+    "Doble página con la cita sobre un cielo con pájaros": "Spread with a quote over a sky with birds",
+    "Doble página sobre la colaboración con el PCE": "Spread about his work with the Communist Party",
+    "Artículo Marcos Ana — Elena Marín": "Marcos Ana article — Elena Marín",
     "Exposición temporal_2026": "Temporary exhibition_2026",
     "Cliente_2026": "Client_2026",
     "Cliente_2025": "Client_2025",
@@ -211,7 +222,7 @@ EN = {
 }
 
 # Textos que se quedan igual en inglés (nombres propios, títulos de obra…)
-IGUAL = {
+IGUAL = {"e_", 
     "Ainhoa Agüera", "Museo de Ciencias Naturales", "Changemakers Day 2026", "Ashoka España", "Tregua", "Instagram", "LinkedIn", "LABASAD",
     "Fundación Telefónica", "Universidad Complutense de Madrid",
     "Adea Information Intelligence", "Fundación Ramón Menéndez Pidal", "wearebold_Freelance", "elena_marín", "elenam969@gmail.com",

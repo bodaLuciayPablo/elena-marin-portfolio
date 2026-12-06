@@ -1002,3 +1002,13 @@ a.boton-flecha:hover { background: var(--color-fondo-accion); }
 
 /* Sobre mí móvil: el filete de la etiqueta ya separa; sin doble línea encima de la trayectoria */
 @media (max-width: 1023px) { .ficha_etiqueta-col + .trayectoria { border-top: 0; } }
+
+/* Cabecera: en móvil el símbolo e_, en escritorio el nombre completo */
+.cabecera_simbolo { font-size: 29px; }
+.cabecera_logotipo--completo { display: none; }
+.cabecera_logo { width: 96px; }
+@media (min-width: 1024px) {
+  .cabecera_simbolo { display: none; }
+  .cabecera_logotipo--completo { display: inline; }
+  .cabecera_logo { width: 200px; }
+}

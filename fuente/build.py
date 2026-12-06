@@ -5,7 +5,7 @@ from plantilla import pagina as _pagina, cta, FLECHA, FLECHA_IZQ, FLECHA_EXT
 FLECHA_EXT_BLANCA = '<img class="icono icono-externa icono-externa--blanca" src="assets/img/flecha-externa.svg" alt="">'
 from i18n import EN, IGUAL
 
-PAGINAS = ["index", "proyectos", "proyecto-museo", "proyecto-tregua", "proyecto-changemakers", "proyecto-ainhoa", "sobre-mi", "lab", "contacto", "aviso-legal"]
+PAGINAS = ["index", "proyectos", "proyecto-museo", "proyecto-tregua", "proyecto-changemakers", "proyecto-ainhoa", "sobre-mi", "lab", "contacto", "aviso-legal", "proyecto-marcos-ana"]
 FALTAN = set()
 
 
@@ -56,7 +56,7 @@ PROYECTOS = [
          alt="Lona de la exposición «Curiosidad por naturaleza» en la fachada del museo"),
     dict(slug="proyecto-tregua.html", titulo="Tregua", meta="Cliente_2026", cat="editorial", etiqueta="Editorial",
          img="tregua.jpg", zoom=False, alt="Dos ejemplares de la revista Tregua"),
-    dict(slug="#", titulo="Artículo Marcos Ana", meta="Cliente_2025", cat="editorial", etiqueta="Editorial",
+    dict(slug="proyecto-marcos-ana.html", titulo="Artículo Marcos Ana", meta="LABASAD_2026", cat="editorial", etiqueta="Editorial",
          img="marcos-ana.jpg", zoom=False, alt="Revista abierta por el artículo sobre Marcos Ana"),
     dict(slug="proyecto-ainhoa.html", titulo="Ainhoa Agüera", meta="Estilista de moda_2026", cat="web", etiqueta="Web",
          img="ainhoa-principal.jpg", zoom=False, alt="Captura de la web de Ainhoa Agüera"),
@@ -208,6 +208,16 @@ tregua = dict(
     alts=["Doble página interior de Tregua", "Doble página con fotografías de bañistas",
           "Portada de Tregua con un chico saltando al agua", "Portada de Tregua con un paisaje rural",
           "Encarte con mapa plegable"],
+    sig="Artículo Marcos Ana", sig_href="proyecto-marcos-ana.html")
+marcos = dict(
+    etiqueta="Editorial", titulo="Artículo Marcos Ana", img="marcos-ana",
+    datos=[("Cliente", "Proyecto editorial_LABASAD"), ("Año", "2026"),
+           ("Disciplina", "Diseño editorial_Maquetación"), ("Formato", "Revista, 8 páginas")],
+    entradilla="Maquetación de «23 años en las cárceles de Franco», un reportaje de Javier Rodríguez Godoy sobre el poeta Fernando Macarro, conocido como Marcos Ana.",
+    parrafo="Un azul profundo unifica todo el artículo: las fotografías de archivo van en monotono, el nombre manuscrito de Marcos Ana hace de cabecera en la portada y las citas destacadas en itálica marcan el ritmo de la lectura.",
+    alts=["Portada de la revista con el retrato de Marcos Ana", "Doble página interior con fotografías de archivo",
+          "Portada del artículo", "Doble página con la cita sobre un cielo con pájaros",
+          "Doble página sobre la colaboración con el PCE"],
     sig="Ainhoa Agüera", sig_href="proyecto-ainhoa.html")
 changemakers = dict(
     etiqueta="Identidad", titulo="Changemakers Day 2026", img="changemakers", libre=True, sin_pareja=True,
@@ -238,6 +248,7 @@ escribir("proyecto-changemakers.html", _pagina("Changemakers Day 2026 — Elena 
 escribir("proyecto-ainhoa.html", _pagina("Ainhoa Agüera — Elena Marín", "proyectos.html", ficha(ainhoa), slug="proyecto-ainhoa.html"))
 escribir("proyecto-museo.html", _pagina("Museo de Ciencias Naturales — Elena Marín", "proyectos.html", ficha(museo), slug="proyecto-museo.html"))
 escribir("proyecto-tregua.html", _pagina("Tregua — Elena Marín", "proyectos.html", ficha(tregua), slug="proyecto-tregua.html"))
+escribir("proyecto-marcos-ana.html", _pagina("Artículo Marcos Ana — Elena Marín", "proyectos.html", ficha(marcos), slug="proyecto-marcos-ana.html"))
 
 
 # ---------------------------------------------------------------- SOBRE MÍ
